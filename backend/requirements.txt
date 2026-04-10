@@ -1,0 +1,15 @@
+fastapi[standard]
+uvicorn
+pydantic
+scikit-learn
+pandas
+numpy
+joblib
+motor
+pymongo
+shap
+pytesseract
+pillow
+python-multipart
+python-jose[cryptography]
+passlib[bcrypt]
